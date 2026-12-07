@@ -1,0 +1,49 @@
+---
+title: XTC v119
+description: "2026-12-08"
+date: 2026-12-04
+sidebar:
+  label: XTC v119
+  order: 97
+---
+
+## Platform
+
+### Adding Users: Support for Names in Email Lists
+
+When inviting users to an organization or project, you can paste a list of email addresses into the invitation field. Previously, XTC accepted only plain email addresses and rejected other formats with a validation error. XTC now also accepts email addresses that include display names (for example, addresses copied directly from email clients).
+
+
+## Load Testing
+
+### Load Test Descriptions and Report Comments
+
+XTC now always interprets load test descriptions and report comments as Markdown, removing the plain-text toggle checkbox.
+
+In the load test table, long descriptions are truncated to a single line with Markdown syntax stripped for readability. Hover over the description to view the full rendered Markdown in a popup.
+
+On a load test's details page, hover over the info icon next to the load test name in the page header to view the rendered Markdown description in a popup.
+
+### AI Analysis Token Usage
+
+The **Resource Usage** page now includes token consumption from failed attempts to generate AI-assisted analysis reports.
+
+### Upper Limit for Machine Count
+
+XTC now limits load tests to a maximum of 5,000 load agent machines across all supported regions and clouds. Tests that exceed this limit fail to start. This limit does not apply to custom or private machines.
+
+:::note
+XTC checks the limit against the **effective** total machine count. If you configure a load test to scale machines with the load factor, XTC uses the scaled machine count. Otherwise, it uses the configured machine count.
+:::
+
+### Available XLT Execution Environments
+
+* XLT 9.x → [9.2.2](/xlt/release-notes/v9_2_x/) (recommended)
+* XLT 10.x → [10.0.0-beta-9](/xlt/release-notes/v10_0_x/)
+
+
+## Monitoring
+
+### Push Notification Topics in Custom Entries
+
+Notification lists can include custom entries that are not tied to a specific user. You can now delete push notification topics configured in these custom entries again.
