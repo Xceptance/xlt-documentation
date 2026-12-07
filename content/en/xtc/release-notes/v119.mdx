@@ -30,10 +30,10 @@ The **Resource Usage** page now includes token consumption from failed attempts 
 
 ### Upper Limit for Machine Count
 
-Load tests are now limited to a maximum of 5,000 load agent machines. Tests that exceed this limit fail to start. This limit applies to the total number of machines provisioned across all supported regions and clouds.
+XTC now limits load tests to a maximum of 5,000 load agent machines across all supported regions and clouds. Tests that exceed this limit fail to start. This limit does not apply to custom or private machines.
 
 :::note
-This limit applies to the **effective** total machine count. If you configure a load test to scale machines with the load factor, XTC checks the scaled machine count. Otherwise, it checks the configured machine count.
+XTC checks the limit against the **effective** total machine count. If you configure a load test to scale machines with the load factor, XTC uses the scaled machine count. Otherwise, it uses the configured machine count.
 :::
 
 ### Available XLT Execution Environments
